@@ -1,0 +1,4 @@
+moviepy
+assemblyai
+elevenlabs
+pydub
